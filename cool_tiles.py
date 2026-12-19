@@ -275,7 +275,7 @@ D = {
  'Biopics': ('#134e4a', '#042f2e', [('spot', '#ccfbf1')], 'feather', '#ccfbf1', {}),
  'True Crime': ('#0c0a09', '#1c1917', [('fog', '#44403c'), ('scan', 30, ['#facc15'])], 'fingerprint', '#facc15', {}),
  'History': ('#3f2a14', '#1c1208', [('fog', '#a16207', 17, .35)], 'building-arch', '#fde68a', {}),
- 'Documentaries': ('#052e16', '#0f172a', [('film',)], 'camera', '#bbf7d0', {}),
+ 'Documentaries': ('#052e16', '#0f172a', [('spot', '#bbf7d0')], 'camera', '#bbf7d0', {}),
  'Docuseries': ('#022c22', '#082f49', [('scan', 25, None)], 'device-tv', '#99f6e4', {}),
  # Comedy & Talk
  'Late Night & Talk': ('#0b1033', '#312e81', [('stars', 14, 260), ('spot', '#fde68a')], 'microphone-2', '#fde68a', {}),
@@ -294,7 +294,7 @@ D = {
  'Hindi Reality': ('#7e22ce', '#be185d', [('spot', '#fde68a'), ('sparkle', '#fde68a')], 'microphone-2', '#fde68a', {}),
  # Hindi / Kids
  'Movies': ('#9d174d', '#c2410c', [('rays', '#fde047', .5, 1.15, 20, 45), ('sparkle', '#fde68a'), ('bokeh', ['#fbbf24', '#f472b6'], 71, 12, 10)], 'movie', '#fef3c7', {}),
- 'Decades': ('#9a3412', '#431407', [('film',), ('rays', '#fdba74', .5, 1.1, 18, 30)], 'hourglass', '#fed7aa', {}),
+ 'Decades': ('#9a3412', '#431407', [('rays', '#fdba74', .5, 1.1, 18, 30)], 'hourglass', '#fed7aa', {}),
  'IMDb Top 250 TV': ('#1c1917', '#3f2d05', [('rays', '#f5c518', .5, 1.15, 20, 35)], 'device-tv', '#f5c518', {}),
  'Shows': ('#c2410c', '#7c2d12', [('half', '#fed7aa', 24, 40)], 'device-tv-old', '#fff7ed', {}),
  'Kids TV': ('#0891b2', '#2563eb', [('half', '#fef08a', 22, 60, (0, 1)), ('sparkle', '#fef08a')], 'device-tv-old', '#fef9c3', {}),
@@ -302,7 +302,7 @@ D = {
 }
 EXTRA = {('🇮🇳 Hindi', 'Movies'), ('🏆 Top Ranked & Awards', 'IMDb Top 250 TV'), ('🎬 Directors', 'Hayao Miyazaki')}
 NO_PHOTO = {'Hayao Miyazaki'}
-DIRECTOR = ('#111113', '#27272a', [('film',), ('spot', '#e4e4e7')], 'movie', '#a1a1aa', {'alpha': .18, 'pos': (.5, .5), 'rot': 0, 'size': .7})
+DIRECTOR = ('#111113', '#27272a', [('spot', '#e4e4e7')], 'movie', '#a1a1aa', {'alpha': .18, 'pos': (.5, .5), 'rot': 0, 'size': .7})
 
 def apply(im, t):
     k, *a = t

@@ -12,7 +12,7 @@
  "🎭 Genres||Animation": "genres/animation.jpg",
  "🎭 Genres||War": "genres/war.jpg",
  "🇮🇳 Hindi||Movies": "hindi/movies.jpg",
- "🇮🇳 Hindi||Decades": "hindi/decades.jpg",
+ "🇮🇳 Hindi||Decades": "hindi/decades-v2.jpg",
  "🇮🇳 Hindi||Shows": "hindi/shows.jpg",
  "✨ Themes||Christmas": "themes/christmas.jpg",
  "✨ Themes||Musicals": "themes/musicals.jpg",
@@ -34,7 +34,7 @@
  "📖 True Stories||Biopics": "true-stories/biopics.jpg",
  "📖 True Stories||True Crime": "true-stories/true-crime.jpg",
  "📖 True Stories||History": "true-stories/history.jpg",
- "📖 True Stories||Documentaries": "true-stories/documentaries.jpg",
+ "📖 True Stories||Documentaries": "true-stories/documentaries-v2.jpg",
  "📖 True Stories||Docuseries": "true-stories/docuseries.jpg",
  "🎙️ Comedy & Talk||Late Night & Talk": "comedy-talk/late-night-talk.jpg",
  "🎙️ Comedy & Talk||News & Current Affairs": "comedy-talk/news-current-affairs.jpg",
@@ -50,5 +50,5 @@
  "🎲 Unscripted||Shark Tank & Business": "unscripted/shark-tank-business.jpg",
  "🎲 Unscripted||Home & DIY": "unscripted/home-diy.jpg",
  "🏆 Top Ranked & Awards||IMDb Top 250 TV": "top-ranked-awards/imdb-top-250-tv.jpg",
- "🎬 Directors||Hayao Miyazaki": "directors/hayao-miyazaki.jpg"
+ "🎬 Directors||Hayao Miyazaki": "directors/hayao-miyazaki-v2.jpg"
 }
