@@ -43,10 +43,10 @@ def frame(im, a=45):
 
 
 # ---------------- decade art at any size ----------------
-def a1970s(w, h, ball=True):
+def a1970s(w, h, ball=True, by=.19):
     im = gradient(w, h, '#2b0a3d', '#120318', 90)
     im = screen(im, glow_blobs(w, h, [(w * .5, h * 1.05, w * .4, '#c2410c'), (w * .5, h * .2, w * .22, '#7e22ce')], h * .12))
-    cx, cy, R = w * .5, h * .19, h * .13
+    cx, cy, R = w * (.5 if by == .19 else .62), h * by, h * .13
     beams = Image.new('L', (w, h), 0); bd = ImageDraw.Draw(beams); rnd = random.Random(70)
     for i in range(16):
         a = math.radians(8 + i * 10.8 + rnd.uniform(-3, 3)); dw = math.radians(1.4)

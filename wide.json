@@ -1,0 +1,262 @@
+{
+ "🇮🇳 Hindi & Punjabi||Hindi Movies": {
+  "tile": "hindi-punjabi-wide/hindi-movies.jpg",
+  "hero": "hero/hindi-punjabi/hindi-movies.jpg",
+  "logo": "logo/hindi-punjabi/hindi-movies.png"
+ },
+ "🇮🇳 Hindi & Punjabi||Hindi Shows": {
+  "tile": "hindi-punjabi-wide/hindi-shows.jpg",
+  "hero": "hero/hindi-punjabi/hindi-shows.jpg",
+  "logo": "logo/hindi-punjabi/hindi-shows.png"
+ },
+ "🇮🇳 Hindi & Punjabi||Punjabi Movies": {
+  "tile": "hindi-punjabi-wide/punjabi-movies.jpg",
+  "hero": "hero/hindi-punjabi/punjabi-movies.jpg",
+  "logo": "logo/hindi-punjabi/punjabi-movies.png"
+ },
+ "🇮🇳 Hindi & Punjabi||Punjabi Shows": {
+  "tile": "hindi-punjabi-wide/punjabi-shows.jpg",
+  "hero": "hero/hindi-punjabi/punjabi-shows.jpg",
+  "logo": "logo/hindi-punjabi/punjabi-shows.png"
+ },
+ "🎭 Genres||Sci-Fi": {
+  "tile": "genres-wide/sci-fi.jpg",
+  "hero": "hero/genres/sci-fi.jpg",
+  "logo": "logo/genres/sci-fi.png"
+ },
+ "🎭 Genres||Romance": {
+  "tile": "genres-wide/romance.jpg",
+  "hero": "hero/genres/romance.jpg",
+  "logo": "logo/genres/romance.png"
+ },
+ "🎭 Genres||Crime": {
+  "tile": "genres-wide/crime.jpg",
+  "hero": "hero/genres/crime.jpg",
+  "logo": "logo/genres/crime.png"
+ },
+ "🎭 Genres||Action": {
+  "tile": "genres-wide/action.jpg",
+  "hero": "hero/genres/action.jpg",
+  "logo": "logo/genres/action.png"
+ },
+ "🎭 Genres||Comedy": {
+  "tile": "genres-wide/comedy.jpg",
+  "hero": "hero/genres/comedy.jpg",
+  "logo": "logo/genres/comedy.png"
+ },
+ "🎭 Genres||Rom-Com": {
+  "tile": "genres-wide/rom-com.jpg",
+  "hero": "hero/genres/rom-com.jpg",
+  "logo": "logo/genres/rom-com.png"
+ },
+ "🎭 Genres||Thriller": {
+  "tile": "genres-wide/thriller.jpg",
+  "hero": "hero/genres/thriller.jpg",
+  "logo": "logo/genres/thriller.png"
+ },
+ "🎭 Genres||Horror": {
+  "tile": "genres-wide/horror.jpg",
+  "hero": "hero/genres/horror.jpg",
+  "logo": "logo/genres/horror.png"
+ },
+ "🎭 Genres||Drama": {
+  "tile": "genres-wide/drama.jpg",
+  "hero": "hero/genres/drama.jpg",
+  "logo": "logo/genres/drama.png"
+ },
+ "🎭 Genres||Family": {
+  "tile": "genres-wide/family.jpg",
+  "hero": "hero/genres/family.jpg",
+  "logo": "logo/genres/family.png"
+ },
+ "🎭 Genres||Animation": {
+  "tile": "genres-wide/animation.jpg",
+  "hero": "hero/genres/animation.jpg",
+  "logo": "logo/genres/animation.png"
+ },
+ "🎭 Genres||War": {
+  "tile": "genres-wide/war.jpg",
+  "hero": "hero/genres/war.jpg",
+  "logo": "logo/genres/war.png"
+ },
+ "✨ Themes||Christmas": {
+  "tile": "themes-wide/christmas.jpg",
+  "hero": "hero/themes/christmas.jpg",
+  "logo": "logo/themes/christmas.png"
+ },
+ "✨ Themes||Musicals": {
+  "tile": "themes-wide/musicals.jpg",
+  "hero": "hero/themes/musicals.jpg",
+  "logo": "logo/themes/musicals.png"
+ },
+ "✨ Themes||Sports Movies": {
+  "tile": "themes-wide/sports-movies.jpg",
+  "hero": "hero/themes/sports-movies.jpg",
+  "logo": "logo/themes/sports-movies.png"
+ },
+ "✨ Themes||Space": {
+  "tile": "themes-wide/space.jpg",
+  "hero": "hero/themes/space.jpg",
+  "logo": "logo/themes/space.png"
+ },
+ "✨ Themes||Heists": {
+  "tile": "themes-wide/heists.jpg",
+  "hero": "hero/themes/heists.jpg",
+  "logo": "logo/themes/heists.png"
+ },
+ "✨ Themes||Superheroes": {
+  "tile": "themes-wide/superheroes.jpg",
+  "hero": "hero/themes/superheroes.jpg",
+  "logo": "logo/themes/superheroes.png"
+ },
+ "✨ Themes||Spies": {
+  "tile": "themes-wide/spies.jpg",
+  "hero": "hero/themes/spies.jpg",
+  "logo": "logo/themes/spies.png"
+ },
+ "✨ Themes||Presidents": {
+  "tile": "themes-wide/presidents.jpg",
+  "hero": "hero/themes/presidents.jpg",
+  "logo": "logo/themes/presidents.png"
+ },
+ "✨ Themes||Courtroom": {
+  "tile": "themes-wide/courtroom.jpg",
+  "hero": "hero/themes/courtroom.jpg",
+  "logo": "logo/themes/courtroom.png"
+ },
+ "✨ Themes||Coming of Age": {
+  "tile": "themes-wide/coming-of-age.jpg",
+  "hero": "hero/themes/coming-of-age.jpg",
+  "logo": "logo/themes/coming-of-age.png"
+ },
+ "✨ Themes||Dystopia": {
+  "tile": "themes-wide/dystopia.jpg",
+  "hero": "hero/themes/dystopia.jpg",
+  "logo": "logo/themes/dystopia.png"
+ },
+ "🕰️ Decades||2020s": {
+  "tile": "decades-wide/2020s.jpg",
+  "hero": "hero/decades/2020s.jpg",
+  "logo": "logo/decades/2020s.png"
+ },
+ "🕰️ Decades||2010s": {
+  "tile": "decades-wide/2010s.jpg",
+  "hero": "hero/decades/2010s.jpg",
+  "logo": "logo/decades/2010s.png"
+ },
+ "🕰️ Decades||2000s": {
+  "tile": "decades-wide/2000s.jpg",
+  "hero": "hero/decades/2000s.jpg",
+  "logo": "logo/decades/2000s.png"
+ },
+ "🕰️ Decades||1990s": {
+  "tile": "decades-wide/1990s.jpg",
+  "hero": "hero/decades/1990s.jpg",
+  "logo": "logo/decades/1990s.png"
+ },
+ "🕰️ Decades||1980s": {
+  "tile": "decades-wide/1980s.jpg",
+  "hero": "hero/decades/1980s.jpg",
+  "logo": "logo/decades/1980s.png"
+ },
+ "🕰️ Decades||1970s": {
+  "tile": "decades-wide/1970s.jpg",
+  "hero": "hero/decades/1970s.jpg",
+  "logo": "logo/decades/1970s.png"
+ },
+ "🎙️ Comedy & Talk||Late Night & Talk": {
+  "tile": "comedy-talk-wide/late-night-talk.jpg",
+  "hero": "hero/comedy-talk/late-night-talk.jpg",
+  "logo": "logo/comedy-talk/late-night-talk.png"
+ },
+ "🎙️ Comedy & Talk||News & Current Affairs": {
+  "tile": "comedy-talk-wide/news-current-affairs.jpg",
+  "hero": "hero/comedy-talk/news-current-affairs.jpg",
+  "logo": "logo/comedy-talk/news-current-affairs.png"
+ },
+ "🎙️ Comedy & Talk||Sketch Comedy": {
+  "tile": "comedy-talk-wide/sketch-comedy.jpg",
+  "hero": "hero/comedy-talk/sketch-comedy.jpg",
+  "logo": "logo/comedy-talk/sketch-comedy.png"
+ },
+ "🎙️ Comedy & Talk||Stand-up": {
+  "tile": "comedy-talk-wide/stand-up.jpg",
+  "hero": "hero/comedy-talk/stand-up.jpg",
+  "logo": "logo/comedy-talk/stand-up.png"
+ },
+ "🎙️ Comedy & Talk||Sitcoms": {
+  "tile": "comedy-talk-wide/sitcoms.jpg",
+  "hero": "hero/comedy-talk/sitcoms.jpg",
+  "logo": "logo/comedy-talk/sitcoms.png"
+ },
+ "🎙️ Comedy & Talk||Hindi Comedy & Talk": {
+  "tile": "comedy-talk-wide/hindi-comedy-talk.jpg",
+  "hero": "hero/comedy-talk/hindi-comedy-talk.jpg",
+  "logo": "logo/comedy-talk/hindi-comedy-talk.png"
+ },
+ "🎲 Unscripted||Game Shows": {
+  "tile": "unscripted-wide/game-shows.jpg",
+  "hero": "hero/unscripted/game-shows.jpg",
+  "logo": "logo/unscripted/game-shows.png"
+ },
+ "🎲 Unscripted||Cooking & Baking": {
+  "tile": "unscripted-wide/cooking-baking.jpg",
+  "hero": "hero/unscripted/cooking-baking.jpg",
+  "logo": "logo/unscripted/cooking-baking.png"
+ },
+ "🎲 Unscripted||Reality & Talent": {
+  "tile": "unscripted-wide/reality-talent.jpg",
+  "hero": "hero/unscripted/reality-talent.jpg",
+  "logo": "logo/unscripted/reality-talent.png"
+ },
+ "🎲 Unscripted||Hindi Reality": {
+  "tile": "unscripted-wide/hindi-reality.jpg",
+  "hero": "hero/unscripted/hindi-reality.jpg",
+  "logo": "logo/unscripted/hindi-reality.png"
+ },
+ "🎲 Unscripted||Travel": {
+  "tile": "unscripted-wide/travel.jpg",
+  "hero": "hero/unscripted/travel.jpg",
+  "logo": "logo/unscripted/travel.png"
+ },
+ "🎲 Unscripted||Shark Tank & Business": {
+  "tile": "unscripted-wide/shark-tank-business.jpg",
+  "hero": "hero/unscripted/shark-tank-business.jpg",
+  "logo": "logo/unscripted/shark-tank-business.png"
+ },
+ "🎲 Unscripted||Home & DIY": {
+  "tile": "unscripted-wide/home-diy.jpg",
+  "hero": "hero/unscripted/home-diy.jpg",
+  "logo": "logo/unscripted/home-diy.png"
+ },
+ "📖 True Stories||Based on a True Story": {
+  "tile": "true-stories-wide/based-on-a-true-story.jpg",
+  "hero": "hero/true-stories/based-on-a-true-story.jpg",
+  "logo": "logo/true-stories/based-on-a-true-story.png"
+ },
+ "📖 True Stories||Biopics": {
+  "tile": "true-stories-wide/biopics.jpg",
+  "hero": "hero/true-stories/biopics.jpg",
+  "logo": "logo/true-stories/biopics.png"
+ },
+ "📖 True Stories||True Crime": {
+  "tile": "true-stories-wide/true-crime.jpg",
+  "hero": "hero/true-stories/true-crime.jpg",
+  "logo": "logo/true-stories/true-crime.png"
+ },
+ "📖 True Stories||History": {
+  "tile": "true-stories-wide/history.jpg",
+  "hero": "hero/true-stories/history.jpg",
+  "logo": "logo/true-stories/history.png"
+ },
+ "📖 True Stories||Documentaries": {
+  "tile": "true-stories-wide/documentaries.jpg",
+  "hero": "hero/true-stories/documentaries.jpg",
+  "logo": "logo/true-stories/documentaries.png"
+ },
+ "📖 True Stories||Docuseries": {
+  "tile": "true-stories-wide/docuseries.jpg",
+  "hero": "hero/true-stories/docuseries.jpg",
+  "logo": "logo/true-stories/docuseries.png"
+ }
+}
