@@ -32,6 +32,7 @@ P = {
  'Baseball': ('#6b3f1d', '#2a160a', [('half', '#e7c9a0', 24, 30)], 'ball-baseball', '#fff7ed', {'alpha': .7}),
  'Hockey': ('#0c4a6e', '#082f49', [('snow',)], 'snowflake', '#e0f2fe', {}),
  'Live': ('#7f1d1d', '#0c0a09', [('scan', 25, ['#ef4444'])], 'broadcast', '#fca5a5', {}),
+ 'Favorites': ('#312e81', '#0b0a1f', [('rays', '#fcd34d', .5, 1.15, 22, 32), ('sparkle', '#fde68a')], 'stars', '#fcd34d', {}),
  'More Sports': ('#1e3a8a', '#0f172a', [('rays', '#93c5fd', .5, 1.15, 22, 30)], 'scoreboard', '#dbeafe', {}),
  'Golf': ('#14532d', '#052e16', [('rays', '#86efac', .5, 1.15, 20, 22)], 'golf', '#fef08a', {'alpha': .85, 'stroke': 1.6}),
  'Oscars': ('#422006', '#0c0a09', [('spot', '#fde68a'), ('sparkle', '#fbbf24')], 'award', '#fcd34d', {}),

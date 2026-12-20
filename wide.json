@@ -333,5 +333,10 @@
   "tile": "sports-wide/more-sports.jpg",
   "hero": "hero/sports/more-sports.jpg",
   "logo": "logo/sports/more-sports.png"
+ },
+ "🏟️ Sports||Favorites": {
+  "tile": "sports-wide/favorites.jpg",
+  "hero": "hero/sports/favorites.jpg",
+  "logo": "logo/sports/favorites.png"
  }
 }
