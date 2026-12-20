@@ -11,9 +11,6 @@
  "🎭 Genres||Family": "genres/family.jpg",
  "🎭 Genres||Animation": "genres/animation.jpg",
  "🎭 Genres||War": "genres/war.jpg",
- "🇮🇳 Hindi||Movies": "hindi/movies.jpg",
- "🇮🇳 Hindi||Decades": "hindi/decades-v2.jpg",
- "🇮🇳 Hindi||Shows": "hindi/shows.jpg",
  "✨ Themes||Christmas": "themes/christmas.jpg",
  "✨ Themes||Musicals": "themes/musicals.jpg",
  "✨ Themes||Sports Movies": "themes/sports-movies.jpg",
@@ -48,5 +45,10 @@
  "🎲 Unscripted||Hindi Reality": "unscripted/hindi-reality.jpg",
  "🎲 Unscripted||Travel": "unscripted/travel.jpg",
  "🎲 Unscripted||Shark Tank & Business": "unscripted/shark-tank-business.jpg",
- "🎲 Unscripted||Home & DIY": "unscripted/home-diy.jpg"
+ "🎲 Unscripted||Home & DIY": "unscripted/home-diy.jpg",
+ "✨ Themes||Presidents": "themes/presidents.jpg",
+ "🇮🇳 Hindi & Punjabi||Hindi Movies": "hindi/hindi-movies.jpg",
+ "🇮🇳 Hindi & Punjabi||Hindi Shows": "hindi/hindi-shows.jpg",
+ "🇮🇳 Hindi & Punjabi||Punjabi Movies": "punjabi/punjabi-movies.jpg",
+ "🇮🇳 Hindi & Punjabi||Punjabi Shows": "punjabi/punjabi-shows.jpg"
 }

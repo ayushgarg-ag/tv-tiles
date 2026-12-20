@@ -269,6 +269,7 @@ D = {
  'Spies': ('#030712', '#111827', [('scan', 30, None)], 'spy', '#e5e7eb', {}),
  'Courtroom': ('#422006', '#1c1009', [('rays', '#fbbf24', .5, -.2, 14, 25)], 'gavel', '#fcd34d', {}),
  'Coming of Age': ('#0369a1', '#f59e0b', [('bokeh', ['#fef3c7', '#bae6fd'], 41, 18, 9)], 'backpack', '#ffffff', {}),
+ 'Presidents': ('#0b1f4d', '#7f1d1d', [('stars', 77, 260), ('rays', '#ffffff', .5, 1.15, 26, 22)], 'flag', '#f8fafc', {'stroke': 1.3}),
  'Dystopia': ('#1a1a1a', '#3b1d0a', [('fog', '#9a3412', 13, .5), ('scan', 30, ['#f97316'])], 'radioactive', '#fb923c', {}),
  # True Stories
  'Based on a True Story': ('#064e3b', '#022c22', [('half', '#34d399', 26, 35)], 'book', '#a7f3d0', {}),
