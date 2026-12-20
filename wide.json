@@ -40,9 +40,9 @@
   "logo": "logo/sports/motor-sports.png"
  },
  "🏟️ Sports||Baseball": {
-  "tile": "sports-wide/baseball.jpg",
-  "hero": "hero/sports/baseball.jpg",
-  "logo": "logo/sports/baseball.png"
+  "tile": "sports-wide/baseball-v2.jpg",
+  "hero": "hero/sports/baseball-v2.jpg",
+  "logo": "logo/sports/baseball-v2.png"
  },
  "🏟️ Sports||Hockey": {
   "tile": "sports-wide/hockey.jpg",
@@ -50,9 +50,9 @@
   "logo": "logo/sports/hockey.png"
  },
  "🏟️ Sports||Golf": {
-  "tile": "sports-wide/golf.jpg",
-  "hero": "hero/sports/golf.jpg",
-  "logo": "logo/sports/golf.png"
+  "tile": "sports-wide/golf-v2.jpg",
+  "hero": "hero/sports/golf-v2.jpg",
+  "logo": "logo/sports/golf-v2.png"
  },
  "🇮🇳 Hindi & Punjabi||Hindi Movies": {
   "tile": "hindi-punjabi-wide/hindi-movies.jpg",
