@@ -1,4 +1,59 @@
 {
+ "🏟️ Sports||Today": {
+  "tile": "sports-wide/today.jpg",
+  "hero": "hero/sports/today.jpg",
+  "logo": "logo/sports/today.png"
+ },
+ "🏟️ Sports||American Football": {
+  "tile": "sports-wide/american-football.jpg",
+  "hero": "hero/sports/american-football.jpg",
+  "logo": "logo/sports/american-football.png"
+ },
+ "🏟️ Sports||Basketball": {
+  "tile": "sports-wide/basketball.jpg",
+  "hero": "hero/sports/basketball.jpg",
+  "logo": "logo/sports/basketball.png"
+ },
+ "🏟️ Sports||Cricket": {
+  "tile": "sports-wide/cricket.jpg",
+  "hero": "hero/sports/cricket.jpg",
+  "logo": "logo/sports/cricket.png"
+ },
+ "🏟️ Sports||Soccer": {
+  "tile": "sports-wide/soccer.jpg",
+  "hero": "hero/sports/soccer.jpg",
+  "logo": "logo/sports/soccer.png"
+ },
+ "🏟️ Sports||Tennis": {
+  "tile": "sports-wide/tennis.jpg",
+  "hero": "hero/sports/tennis.jpg",
+  "logo": "logo/sports/tennis.png"
+ },
+ "🏟️ Sports||Fight (UFC, Boxing)": {
+  "tile": "sports-wide/fight-ufc-boxing.jpg",
+  "hero": "hero/sports/fight-ufc-boxing.jpg",
+  "logo": "logo/sports/fight-ufc-boxing.png"
+ },
+ "🏟️ Sports||Motor Sports": {
+  "tile": "sports-wide/motor-sports.jpg",
+  "hero": "hero/sports/motor-sports.jpg",
+  "logo": "logo/sports/motor-sports.png"
+ },
+ "🏟️ Sports||Baseball": {
+  "tile": "sports-wide/baseball.jpg",
+  "hero": "hero/sports/baseball.jpg",
+  "logo": "logo/sports/baseball.png"
+ },
+ "🏟️ Sports||Hockey": {
+  "tile": "sports-wide/hockey.jpg",
+  "hero": "hero/sports/hockey.jpg",
+  "logo": "logo/sports/hockey.png"
+ },
+ "🏟️ Sports||Golf": {
+  "tile": "sports-wide/golf.jpg",
+  "hero": "hero/sports/golf.jpg",
+  "logo": "logo/sports/golf.png"
+ },
  "🇮🇳 Hindi & Punjabi||Hindi Movies": {
   "tile": "hindi-punjabi-wide/hindi-movies.jpg",
   "hero": "hero/hindi-punjabi/hindi-movies.jpg",
@@ -258,5 +313,25 @@
   "tile": "true-stories-wide/docuseries.jpg",
   "hero": "hero/true-stories/docuseries.jpg",
   "logo": "logo/true-stories/docuseries.png"
+ },
+ "👶 Kids||Kids TV": {
+  "tile": "kids-wide/kids-tv.jpg",
+  "hero": "hero/kids/kids-tv.jpg",
+  "logo": "logo/kids/kids-tv.png"
+ },
+ "👶 Kids||Animated Movies": {
+  "tile": "kids-wide/animated-movies.jpg",
+  "hero": "hero/kids/animated-movies.jpg",
+  "logo": "logo/kids/animated-movies.png"
+ },
+ "🏟️ Sports||Live": {
+  "tile": "sports-wide/live.jpg",
+  "hero": "hero/sports/live.jpg",
+  "logo": "logo/sports/live.png"
+ },
+ "🏟️ Sports||More Sports": {
+  "tile": "sports-wide/more-sports.jpg",
+  "hero": "hero/sports/more-sports.jpg",
+  "logo": "logo/sports/more-sports.png"
  }
 }

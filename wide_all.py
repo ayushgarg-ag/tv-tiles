@@ -31,6 +31,8 @@ P = {
  'Motor Sports': ('#1f2937', '#030712', [('scan', 25, ['#ef4444', '#f8fafc'])], 'steering-wheel', '#f87171', {}),
  'Baseball': ('#1e3a8a', '#0b1a3d', [('half', '#bfdbfe', 24, 35)], 'ball-baseball', '#f8fafc', {}),
  'Hockey': ('#0c4a6e', '#082f49', [('snow',)], 'snowflake', '#e0f2fe', {}),
+ 'Live': ('#7f1d1d', '#0c0a09', [('scan', 25, ['#ef4444'])], 'broadcast', '#fca5a5', {}),
+ 'More Sports': ('#1e3a8a', '#0f172a', [('rays', '#93c5fd', .5, 1.15, 22, 30)], 'scoreboard', '#dbeafe', {}),
  'Golf': ('#365314', '#14532d', [('bokeh', ['#bef264', '#86efac'], 33, 12, 10)], 'golf', '#f7fee7', {}),
  'Oscars': ('#422006', '#0c0a09', [('spot', '#fde68a'), ('sparkle', '#fbbf24')], 'award', '#fcd34d', {}),
  'Emmys': ('#1c1917', '#3f2d05', [('rays', '#fbbf24', .5, 1.15, 22, 30)], 'trophy', '#fde68a', {}),
@@ -44,6 +46,7 @@ D.update({k: v for k, v in P.items() if v})
 COLL = {  # collection -> (folder dir, [folder titles in file order are read from JSON; this is just the set])
     '🎭 Genres': 'genres', '✨ Themes': 'themes', '🕰️ Decades': 'decades', '🎙️ Comedy & Talk': 'comedy-talk',
     '🎲 Unscripted': 'unscripted', '📖 True Stories': 'true-stories', '🇮🇳 Hindi & Punjabi': 'hindi-punjabi',
+    '🏟️ Sports': 'sports', '👶 Kids': 'kids',
 }
 slug = ct.slug
 
@@ -206,6 +209,6 @@ if __name__ == '__main__':
     import json
     out = sys.argv[1]; src = sys.argv[2]
     data = json.load(open(src))
-    folders = [(c['title'], [f['title'] for f in c['folders']]) for c in data if c['title'] in COLL]
+    folders = [(c['title'], [f['title'] for f in c['folders'] if c['title'] == '🕰️ Decades' or f['title'] in D]) for c in data if c['title'] in COLL]
     man = build(folders, out, set(sys.argv[3].split('|')) if len(sys.argv) > 3 else None)
     json.dump(man, open(f'{out}/wide.json', 'w'), ensure_ascii=False, indent=1)
